@@ -1,0 +1,59 @@
+{
+  "credit": {
+    "dataset": "OpenML 31 / German Credit",
+    "n": 1000,
+    "train": 700,
+    "test": 300,
+    "split": "stratified random; no dates available; not temporal validation",
+    "models": {
+      "logistic": {
+        "cv_brier": 0.17400072058592214,
+        "cv_auc": 0.7634013605442177,
+        "test_auc": 0.8010582010582011,
+        "test_average_precision": 0.6446740234656676,
+        "test_brier": 0.15738235698383576
+      },
+      "calibrated_logistic": {
+        "cv_brier": 0.17101905943016324,
+        "cv_auc": 0.7655976676384839,
+        "test_auc": 0.8043386243386244,
+        "test_average_precision": 0.6533781407626023,
+        "test_brier": 0.1598835628217846
+      },
+      "random_forest": {
+        "cv_brier": 0.17327821803368326,
+        "cv_auc": 0.7830320699708455,
+        "test_auc": 0.7914814814814815,
+        "test_average_precision": 0.6005032041847771,
+        "test_brier": 0.17045045969439984
+      },
+      "baseline": {
+        "test_brier": 0.21,
+        "test_auc": 0.5
+      }
+    },
+    "selected_by_training_cv_brier": "calibrated_logistic"
+  },
+  "market": {
+    "assets": [
+      "SPY",
+      "IEF",
+      "GLD"
+    ],
+    "window": 250,
+    "confidence": 0.975,
+    "observations": 2753,
+    "costs": "excluded",
+    "weights": "equal; daily rebalanced",
+    "historical_var": {
+      "exceptions": 77,
+      "exception_rate": 0.027969487831456592,
+      "coverage_binomial_pvalue": 0.32814031616382483
+    },
+    "normal_var": {
+      "exceptions": 95,
+      "exception_rate": 0.03450780966218671,
+      "coverage_binomial_pvalue": 0.0022212625082727415
+    }
+  }
+}

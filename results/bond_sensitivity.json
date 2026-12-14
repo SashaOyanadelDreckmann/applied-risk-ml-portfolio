@@ -1,0 +1,49 @@
+{
+  "assumptions": {
+    "face": 100,
+    "annual_coupon": 0.04,
+    "maturity_years": 5,
+    "flat_yield": 0.05
+  },
+  "price": 95.67052332936916,
+  "modified_duration": 4.400307266293498,
+  "convexity": 24.472406041921655,
+  "scenarios": [
+    {
+      "shock_bps": -200,
+      "exact_return": 0.09312360325607627,
+      "duration_convexity_return": 0.0929006265342543,
+      "approximation_error": -0.00022297672182197692
+    },
+    {
+      "shock_bps": -100,
+      "exact_return": 0.045254029349516056,
+      "duration_convexity_return": 0.04522669296503107,
+      "approximation_error": -2.733638448498832e-05
+    },
+    {
+      "shock_bps": -50,
+      "exact_return": 0.022310824945189545,
+      "duration_convexity_return": 0.02230744140699151,
+      "approximation_error": -3.383538198033914e-06
+    },
+    {
+      "shock_bps": 50,
+      "exact_return": -0.02169895146962686,
+      "duration_convexity_return": -0.02169563125594347,
+      "approximation_error": 3.320213683388057e-06
+    },
+    {
+      "shock_bps": 100,
+      "exact_return": -0.04280577504945493,
+      "duration_convexity_return": -0.042779452360838896,
+      "approximation_error": 2.6322688616034484e-05
+    },
+    {
+      "shock_bps": 200,
+      "exact_return": -0.08331840738206742,
+      "duration_convexity_return": -0.08311166411748563,
+      "approximation_error": 0.00020674326458178238
+    }
+  ]
+}

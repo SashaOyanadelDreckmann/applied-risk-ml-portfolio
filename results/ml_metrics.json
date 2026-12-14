@@ -1,0 +1,36 @@
+{
+  "dataset": "scikit-learn diabetes regression, 442 observations",
+  "train": 331,
+  "test": 111,
+  "selection": "5-fold training CV MAE; test excluded from selection",
+  "selected": "ridge",
+  "models": {
+    "baseline": {
+      "cv_mae": 66.62769019397012,
+      "test_mae": 65.52742168150024,
+      "test_rmse": 74.88122548938378,
+      "test_r2": -0.014016723490579253,
+      "parameters": {}
+    },
+    "ridge": {
+      "cv_mae": 45.75396956448161,
+      "test_mae": 41.507341526057814,
+      "test_rmse": 53.31823922016362,
+      "test_r2": 0.4858961827089975,
+      "parameters": {
+        "ridge__alpha": 1
+      }
+    },
+    "forest": {
+      "cv_mae": 49.259045167951875,
+      "test_mae": 41.89663067112876,
+      "test_rmse": 52.620698258940514,
+      "test_r2": 0.4992598162907784,
+      "parameters": {
+        "max_features": 0.7,
+        "min_samples_leaf": 8
+      }
+    }
+  },
+  "mae_improvement_over_baseline": 0.36656531783279056
+}
